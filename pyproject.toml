@@ -1,0 +1,16 @@
+[project]
+name = "kibats_region"
+version = "1.0.0"
+description = "Окружение участника регионального этапа чемпионата"
+requires-python = ">=3.13"
+dependencies = [
+    "ruff>=0.15.5",
+    "ty>=0.0.21",
+]
+
+[dependency-groups]
+dev = [
+    "notebook>=7.7.0",
+    "openpyxl>=3.1.5",
+    "python-docx>=1.2.0",
+]

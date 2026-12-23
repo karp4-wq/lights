@@ -1,0 +1,8 @@
+.venv
+.ruff_cache
+.idea
+dev
+AGENTS.md
+solution
+.ipynb_checkpoints/
+*.txt
